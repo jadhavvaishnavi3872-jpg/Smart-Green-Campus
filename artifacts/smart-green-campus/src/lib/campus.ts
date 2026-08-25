@@ -121,9 +121,14 @@ export function clearSession() {
 }
 
 export function createComplaint(input: Omit<Complaint, 'id' | 'date' | 'status'>): Complaint {
+  const existingIds = new Set(getComplaints().map((item) => item.id));
+  let id = '';
+  do {
+    id = `SGC-${Date.now().toString().slice(-6)}${Math.floor(Math.random() * 9)}`;
+  } while (existingIds.has(id));
   const complaint: Complaint = {
     ...input,
-    id: `SGC-${Date.now().toString().slice(-6)}${Math.floor(Math.random() * 9)}`,
+    id,
     date: new Date().toISOString().slice(0, 10),
     status: 'Pending',
   };
