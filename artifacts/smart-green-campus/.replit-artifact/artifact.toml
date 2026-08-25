@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Smart Green Campus"
+description = "A responsive campus sustainability platform where students report environmental and infrastructure issues, track complaints, and college staff manage resolution workflows."
+version = "1.0.0"
+id = "artifacts/smart-green-campus"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25069
+
+[services.development]
+run = "pnpm --filter @workspace/smart-green-campus run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/smart-green-campus", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/smart-green-campus/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25069"
+BASE_PATH = "/"

@@ -1,0 +1,146 @@
+Build a modern, responsive web application called "Smart Green Campus".
+
+Purpose:
+The website is a single platform for students and college staff to report and manage campus environmental and infrastructure issues.
+
+Target users:
+1. Students
+2. Admin/College staff
+
+Create a polished working prototype with a clean green-and-white sustainability theme.
+
+MAIN PAGES:
+
+1. HOME PAGE
+- Modern hero section with title "Smart Green Campus"
+- Subtitle: "Making our campus cleaner, greener and smarter."
+- Buttons: "Report an Issue" and "View Dashboard"
+- Show 3 feature cards:
+  - Waste Management
+  - Water Management
+  - Energy Management
+- Add a simple statistics section:
+  - Issues Reported
+  - Issues Resolved
+  - Water Saved
+  - Energy Saved
+- Add footer.
+
+2. LOGIN PAGE
+- Email field
+- Password field
+- Login button
+- Role selection: Student / Admin
+- Add demo login functionality.
+- Student login should open the student dashboard.
+- Admin login should open the admin dashboard.
+
+3. STUDENT DASHBOARD
+Show:
+- Welcome message
+- Total complaints submitted
+- Pending complaints
+- Resolved complaints
+- Recent complaints
+- Button "Report New Issue"
+
+4. REPORT ISSUE PAGE
+Create a form containing:
+- Issue category dropdown:
+  Waste
+  Water Leakage
+  Broken Light
+  Energy
+  Other
+- Issue title
+- Description
+- Campus location
+- Optional image upload
+- Submit button
+
+After submission:
+- Show a success message.
+- Add the complaint to the complaint list.
+- Give it a unique complaint ID.
+- Initial status should be "Pending".
+
+5. MY COMPLAINTS PAGE
+Display complaints in attractive cards/table format.
+
+Each complaint should show:
+- Complaint ID
+- Category
+- Location
+- Date
+- Description
+- Status
+
+Status values:
+Pending → In Progress → Resolved
+
+Use different visual indicators for each status.
+
+6. ADMIN DASHBOARD
+Create an admin dashboard containing:
+- Total complaints
+- Pending complaints
+- In Progress complaints
+- Resolved complaints
+
+Show all complaints in a table.
+
+Admin should be able to:
+- View complaint details
+- Change complaint status
+- Filter by category
+- Filter by status
+- Search complaints
+
+7. GREEN ACTIVITY PAGE
+Add a simple section where students can see campus sustainability activities:
+- Tree Plantation
+- Clean Campus Drive
+- Water Conservation
+- Energy Saving Campaign
+
+Show activity cards with title, date and description.
+
+DESIGN:
+- Green and white primary theme
+- Modern college project UI
+- Clean cards with rounded corners
+- Professional dashboard
+- Simple navigation bar
+- Responsive on mobile, tablet and desktop
+- Use suitable icons
+- Add subtle animations
+- Use readable fonts
+- Do not make the design overly complicated.
+
+NAVIGATION:
+Navbar should contain:
+Home
+Dashboard
+Report Issue
+My Complaints
+Green Activities
+Login
+
+FUNCTIONALITY:
+- Use mock/local data for the prototype.
+- No external database is required initially.
+- Store submitted complaints in browser local storage so that they remain after refreshing.
+- Make all buttons and navigation work.
+- Do not leave placeholder buttons.
+- Make the complete student → complaint → admin → status update flow functional.
+
+IMPORTANT:
+This is a 2-hour college/SIH prototype, so prioritize a working and visually impressive frontend over complex backend development.
+
+After building the app:
+1. Run the project.
+2. Check for errors.
+3. Fix all errors automatically.
+4. Make sure every page is accessible.
+5. Make sure the complaint submission and status update work.
+6. Make the website ready for demonstration.
